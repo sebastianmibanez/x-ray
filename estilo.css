@@ -1,0 +1,54 @@
+:root {
+  --fondo: #f6f4ef;
+  --tinta: #1d1d1b;
+  --suave: #5f5d57;
+  --linea: #dcd8ce;
+  --acento: #d4472a;
+  --acento-fondo: #f7e3dc;
+  --ancho: 720px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 17px/1.6 "Iowan Old Style", Georgia, serif;
+}
+a { color: inherit; }
+.top, main, footer { max-width: var(--ancho); margin: 0 auto; padding: 0 20px; }
+.top {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 24px; padding-bottom: 24px;
+  font-family: system-ui, sans-serif; font-size: 15px;
+}
+.marca { font-weight: 700; text-decoration: none; letter-spacing: -0.02em; font-size: 20px; }
+.marca span { color: var(--acento); }
+nav a { margin-left: 18px; text-decoration: none; color: var(--suave); }
+nav a:hover { color: var(--tinta); }
+.hero { padding: 48px 0 32px; border-bottom: 1px solid var(--linea); }
+.kicker { font-family: system-ui, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--acento); margin: 0 0 12px; }
+h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 20px; }
+.lead { font-size: 19px; color: var(--suave); margin: 0; }
+.bloque { padding: 36px 0; border-bottom: 1px solid var(--linea); }
+h2 { font-family: system-ui, sans-serif; font-size: 20px; margin: 0 0 16px; }
+h3 { font-family: system-ui, sans-serif; font-size: 17px; margin: 0 0 6px; }
+.pasos { padding-left: 22px; margin: 0; }
+.pasos li { margin-bottom: 12px; }
+.grilla { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.caso { border: 1px solid var(--linea); border-radius: 10px; padding: 16px; background: #fff; }
+.caso p { margin: 0; color: var(--suave); font-size: 15px; }
+.caso.destacado { border-color: var(--acento); background: var(--acento-fondo); }
+.vacio { color: var(--suave); font-style: italic; margin: 0; }
+.tarjeta { display: block; text-decoration: none; border: 1px solid var(--linea); border-radius: 10px; padding: 18px; background: #fff; }
+.tarjeta:hover { border-color: var(--tinta); }
+.tarjeta p { margin: 0; color: var(--suave); }
+.fecha { font-family: system-ui, sans-serif; font-size: 13px; color: var(--suave); }
+.aviso p { color: var(--suave); margin: 0; }
+footer { padding: 32px 20px 48px; font-family: system-ui, sans-serif; font-size: 13px; color: var(--suave); }
+article h1 { margin-top: 24px; }
+article h2 { margin-top: 32px; }
+article .volver { font-family: system-ui, sans-serif; font-size: 14px; color: var(--suave); }
+@media (max-width: 560px) {
+  .grilla { grid-template-columns: 1fr; }
+  nav a { margin-left: 12px; }
+}
